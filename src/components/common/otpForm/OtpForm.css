@@ -1,0 +1,16 @@
+.validate-app{
+  text-align: center;
+  height:100vh;;
+}
+
+.otp-app{
+  z-index: 101;
+  margin: 0 auto;
+}
+
+.otp-inputs{
+  width:50px;
+  margin: 10px;
+  font-size: 30px;
+  text-align: center;
+}

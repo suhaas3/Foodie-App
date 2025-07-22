@@ -15,6 +15,7 @@ const App = () => {
   const { isAuthenticated } = useSelector(state => state.auth)
   const Header = lazy(() => import('./components/layouts/Header'))
   const Footer = lazy(() => import('./components/layouts/Footer'))
+  const OtpForm=lazy(() => import ("./components/common/otpForm/OtpForm.js"))
 
 
 
@@ -42,6 +43,8 @@ const App = () => {
                     }
                   />
                 ))}
+                <Route path="/otpValidate" element={<OtpForm />} />
+                
               </Routes>
             </div>
           </main>
